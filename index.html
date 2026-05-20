@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bent Blends Barbershop</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:black;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:gold;
+    margin:0;
+    font-size:40px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    background:#222;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 25px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card h3{
+    color:gold;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BENT BLENDS</h1>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Fresh Cuts. Clean Blends.</h2>
+    <p>Atlanta's premium barbershop experience.</p>
+
+    <a class="btn" href="#contact">Book Appointment</a>
+</div>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Fade Cuts</h3>
+            <p>Sharp modern fades for every style.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beard Trims</h3>
+            <p>Clean beard shaping and lineups.</p>
+        </div>
+
+        <div class="card">
+            <h3>Kids Cuts</h3>
+            <p>Fresh cuts for the younger generation.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <p>📍 Atlanta, Georgia</p>
+    <p>📞 (404) 555-0199</p>
+    <p>🕒 Mon–Sat | 9AM – 7PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Bent Blends Barbershop</p>
+</footer>
+
+</body>
+</html>
